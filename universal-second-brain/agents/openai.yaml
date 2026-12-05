@@ -1,0 +1,4 @@
+interface:
+  display_name: "Universal Second Brain"
+  short_description: "Build and maintain a portable, source-linked AI knowledge base."
+  default_prompt: "Initialize my second brain for this project using available persistent storage, then process authorized sources."
